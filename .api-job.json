@@ -1,0 +1,8 @@
+{
+  "verify": [
+    [
+      "bash",
+      "scripts/lint.sh"
+    ]
+  ]
+}
